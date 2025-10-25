@@ -1,0 +1,7 @@
+<resources>
+    <string name="logo_desc">орёл-логотип</string>
+    <string name="app_name">My Application</string>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize as needed -->
+    </style>
+</resources>
